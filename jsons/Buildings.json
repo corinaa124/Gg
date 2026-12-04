@@ -28,7 +28,7 @@
         "specialistSlots": {"Scientist": 2},
         "uniques": ["[-60]% Gold cost of acquiring tiles [in this city]",
 	    "All newly-trained [non-[Air]] units [in this city] receive the [Organic Remedies] promotion",
-	    "[+3 Gold, +1 Production, +1 Culture] per [1] population [in this city]"],
+	    "[+2 Gold, +1 Production, +1 Faith] per [1] population [in this city]"],
         "requiredTech": "Agriculture"
     },
 ]
