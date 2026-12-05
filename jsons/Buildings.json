@@ -12,7 +12,7 @@
 		"[+1 Food] from [Grassland] tiles [in this city]",
         "[+1 Food] from [Plains] tiles [in this city]",
 		"[+1 Food] from [Tundra] tiles [in this city]",
-		"[+1 Production] from [Farm] tiles [in this city]",
+		"[+1 Food] from [Farm] tiles [in this city]",
 		"[40]% Food is carried over after population increases [in this city]",
         "[-50]% Unhappiness from [Population] [in this city]"],
         "requiredTech": "Agriculture"
