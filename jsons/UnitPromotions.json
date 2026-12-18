@@ -2,5 +2,14 @@
 	{
 		"name": "Organic Remedies",
 		"uniques": ["[+1] Movement", "[+1] Sight", "Ignores terrain cost", "May enter foreign tiles without open borders"],
+	},
+	{
+		"name": "Organic",
+		"uniques": ["[+50]% Strength <when fighting in [Open terrain] tiles>",
+			"[+50]% Strength <when fighting in [Rough terrain] tiles>",
+			"Unit will heal every turn, even if it performs an action"
+		],
+		"unitTypes": ["Mounted","Armored"]
 	}
 ]
+		
