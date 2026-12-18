@@ -7,7 +7,8 @@
 		"name": "Organic",
 		"uniques": ["[+50]% Strength <when fighting in [Open terrain] tiles>",
 			"[+50]% Strength <when fighting in [Rough terrain] tiles>",
-			"Unit will heal every turn, even if it performs an action"
+			"Unit will heal every turn, even if it performs an action",
+			"[+30]% Strength <vs [Ranged] units> <when defending>"
 		],
 		"unitTypes": ["Mounted","Armored"]
 	}
