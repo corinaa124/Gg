@@ -51,7 +51,8 @@
         "requiredTech": "Sailing"
 	},
 	{
-		"name": "Temple",
+		"name": "Templex",
+		"replaces":"Temple"
 		"uniqueTo": "Austria",
 		"faith": 2,
 		"requiredBuilding": "Shrine",
