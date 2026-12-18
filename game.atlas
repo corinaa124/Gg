@@ -46,7 +46,7 @@ BuildingIcons/Cannery
   orig: 200, 200
   offset: 0, 0
   index: -1
-BuildingIcons/Cinema
+BuildingIcons/Templex
   rotate: false
   xy: 212, 270
   size: 200, 200
