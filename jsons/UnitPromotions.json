@@ -11,6 +11,10 @@
 			"[+30]% Strength <vs [Ranged] units> <when defending>"
 		],
 		"unitTypes": ["Mounted","Armored"]
-	}
+	},
+	{
+		"name": "Devo",
+		"uniques": ["[+1] Movement"],
+	},
 ]
 		
