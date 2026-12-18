@@ -242,4 +242,11 @@ UnitPromotionIcons/Organic
   orig: 50, 50
   offset: 0, 0
   index: -1
+UnitPromotionIcons/Devo
+  rotate: false
+  xy: 4, 4
+  size: 50, 50
+  orig: 50, 50
+  offset: 0, 0
+  index: -1
 
