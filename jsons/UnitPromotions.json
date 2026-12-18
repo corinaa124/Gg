@@ -10,7 +10,7 @@
 			"Unit will heal every turn, even if it performs an action",
 			"[+30]% Strength <vs [Ranged] units> <when defending>",
 			"[+50]% Strength <vs [Melee] units> <when defending>",
-			"[+15] HP when healing <in [Foreign Land] tiles>"
+			"[+10] HP when healing <in [Foreign Land] tiles>"
 		],
 		"unitTypes": ["Mounted","Armored"]
 	},
