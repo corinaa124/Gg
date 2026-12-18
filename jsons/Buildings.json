@@ -12,7 +12,7 @@
         "uniques": ["[+2 Food, +1 Production, +2 Gold] from [Hill] tiles [in this city]",
 		"[+1 Food] from [Grassland] tiles [in this city]",
         "[+1 Food] from [Plains] tiles [in this city]",
-		"[+1 Food] from [Tundra] tiles [in this city]",
+		"[+5 Production, +6 Science] from [Great Improvement] tiles [in this city]",
 		"[+1 Food] from [Farm] tiles [in this city] <after discovering [Construction]>",
 		"[+1 Food] from [Water] tiles [in this city] <after discovering [Construction]>",
 		"[20]% Food is carried over after population increases [in this city]",
