@@ -49,5 +49,18 @@
         "maintenance": 1,
         "uniques": ["Must be next to [Coast]"],
         "requiredTech": "Sailing"
-	}
+	},
+	{
+		"name": "Temple",
+		"uniqueTo": "Austria",
+		"faith": 2,
+		"requiredBuilding": "Shrine",
+		"maintenance": 2,
+		"hurryCostModifier": 25,
+		"requiredTech": "Philosophy",
+		"uniques": ["Only available <when religion is enabled>", "Destroyed when the city is captured",
+		"All newly-trained [Missionary] units [in this city] receive the [Devo] promotion",
+        "All newly-trained [Great Prophet] units [in this city] receive the [Devo] promotion"]
+		],
+	},
 ]
