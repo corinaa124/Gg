@@ -36,8 +36,18 @@
 	    "All newly-trained [non-[Air]] units [in this city] receive the [Organic Remedies] promotion",
 		"All newly-trained [relevant] units [in this city] receive the [Organic] promotion",
 	    "[+2 Gold, +1 Production, +1 Faith] per [1] population [in this city]",
-		"All newly-trained [Missionary] units [in this city] receive the [Devout] promotion",
-        "All newly-trained [Great Prophet] units [in this city] receive the [Devout] promotion"],
+		"All newly-trained [Missionary] units [in this city] receive the [Devo] promotion",
+        "All newly-trained [Great Prophet] units [in this city] receive the [Devo] promotion"],
         "requiredTech": "Agriculture"
     },
+	{
+        "name": "Seaside Resort",
+        "cost": 100,
+		"uniqueTo": "Austria",
+		"production": 5,
+        "happiness": 1,
+        "maintenance": 1,
+        "uniques": ["Must be next to [Coast]"],
+        "requiredTech": "Sailing"
+	}
 ]
