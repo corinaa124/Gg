@@ -15,7 +15,9 @@
 			"[+1] Range",
 			"[+1] Movement",
 			"Can build [Land] improvements on tiles",
-			"[Great General] is earned [100]% faster"
+			"[Great General] is earned [100]% faster",
+			"Automation is a primary action",
+			"Can move after attacking"
 		],
 	},
 	{
