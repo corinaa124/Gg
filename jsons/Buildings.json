@@ -28,8 +28,8 @@
         "maintenance": 2,
         "requiredTech": "Archery",
         "uniques": ["Earn [100]% of killed [Military] unit's [Cost] as [Science]",
-		"[+1 Happiness, +8 Science] [in all cities with a garrison]",
-		"Allied City-States will occasionally gift Great People"]
+		"Allied City-States will occasionally gift Great People",
+		"[+5 Production, +8 Science, +2 Food] [in all cities connected to capital]"]
 	},
     {
         "name": "Arboretium",
