@@ -30,6 +30,7 @@
         "uniques": ["Earn [100]% of killed [Military] unit's [Cost] as [Science]",
 		"[+1 Happiness, +8 Science] [in all cities with a garrison]",
 		"Allied City-States will occasionally gift Great People"]
+	},
     {
         "name": "Arboretium",
 	"replaces":"Monument",
