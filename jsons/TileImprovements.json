@@ -1,6 +1,6 @@
 [
 	{
-		"name": "Polderx",
+		"name": "Foundry",
 		"uniqueTo": "Austria",
 		"food": 3,
 		"terrainsCanBeBuiltOn": ["Grass", "Flood plains"],
