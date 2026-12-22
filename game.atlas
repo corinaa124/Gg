@@ -60,7 +60,7 @@ BuildingIcons/Desalination Plant
   orig: 100, 100
   offset: 0, 0
   index: -1
-TileImprovementIcons/Foundry
+TileSets/HexaRealm/Tiles/Foundry
   rotate: false
   xy: 1152, 53
   size: 100, 100
