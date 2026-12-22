@@ -52,7 +52,7 @@
     },
 	{
         "name": "Seaside Resort",
-        "cost": 100,
+        "cost": 50,
 		"uniqueTo": "Austria",
 		"production": 5,
         "happiness": 1,
@@ -62,13 +62,13 @@
 	},
 	{
 		"name": "Templex",
-		"replaces":"Temple"
+		"replaces":"Shrine"
 		"uniqueTo": "Austria",
 		"faith": 2,
-		"requiredBuilding": "Shrine",
+		"production": 2,
 		"maintenance": 2,
 		"hurryCostModifier": 25,
-		"requiredTech": "Philosophy",
+		"requiredTech": "Pottery",
 		"uniques": ["Only available <when religion is enabled>", "Destroyed when the city is captured",
 		"All newly-trained [Missionary] units [in this city] receive the [Devo] promotion",
         "All newly-trained [Great Prophet] units [in this city] receive the [Devo] promotion"]
