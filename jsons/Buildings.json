@@ -32,7 +32,8 @@
 		"[+5 Production, +8 Science, +2 Food] [in all cities connected to capital]",
 		"[-40]% Gold cost of upgrading <for [Military] units>",
 		"[+1 Gold, +1 Happiness] per [2] population [in capital]",
-		"[+100]% Natural religion spread [in this city]", "Only available <when religion is enabled>"]
+		"[+100]% Natural religion spread [in this city]", "Only available <when religion is enabled>",
+		"[-25]% City-State Influence degradation"]
 	},
     {
         "name": "Arboretium",
