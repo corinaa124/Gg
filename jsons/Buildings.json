@@ -29,7 +29,8 @@
         "requiredTech": "Archery",
         "uniques": ["Earn [100]% of killed [Military] unit's [Cost] as [Science]",
 		"Allied City-States will occasionally gift Great People",
-		"[+5 Production, +8 Science, +2 Food] [in all cities connected to capital]"]
+		"[+5 Production, +8 Science, +2 Food] [in all cities connected to capital]",
+		"[-40]% Gold cost of upgrading <for [Military] units>"]
 	},
     {
         "name": "Arboretium",
