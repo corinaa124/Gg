@@ -1,7 +1,7 @@
 [
 	{
 		"name": "Organic Remedies",
-		"uniques": ["[+1] Movement", "[+1] Sight", "Ignores terrain cost", "Can instantly construct a [Barbarian encampment] improvement"],
+		"uniques": ["[+1] Movement", "[+1] Sight", "Ignores terrain cost", "Can instantly construct a [Farm] improvement"],
 	},
 	{
 		"name": "Organic",
