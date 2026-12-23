@@ -84,7 +84,6 @@
 		"production": 5,
         "happiness": 1,
         "maintenance": 1,
-        "uniques": ["[-1 Happiness, +1 Production, +10 Food] per [1] population [in this city]", "Unsellable"],
-        "requiredTech": "Archery"
+        "uniques": ["[-2 Happiness, +1 Production, +10 Food] per [1] population [in this city]", "Unsellable", "Never destroyed when the city is captured"],
 	}
 ]
