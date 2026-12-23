@@ -79,9 +79,10 @@
 	},
 	{
         "name": "Cannery",
-        "cost": 2,
+        "cost": 60,
 		"uniqueTo": "Austria",
         "maintenance": 10,
-        "uniques": ["[-2 Happiness, +1 Production, +10 Food] per [1] population [in this city]", "Unsellable", "Never destroyed when the city is captured", "[-100]% weight to this choice for AI decisions"],
+		"requiredTech": "Sailing",
+        "uniques": ["[-2 Happiness, -1 Production, +10 Food] per [1] population [in this city]", "Unsellable", "Never destroyed when the city is captured", "[-100]% weight to this choice for AI decisions", "Only available <in cities without a [Bakery]>"],
 	}
 ]
