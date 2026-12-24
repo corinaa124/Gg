@@ -67,7 +67,7 @@ TileSets/HexaRealm/Tiles/Foundry
   orig: 100, 100
   offset: 0, 0
   index: -1
-BuildingIcons/Fruiticetium
+ImprovementIcons/Farmx
   rotate: false
   xy: 1278, 162
   size: 100, 100
