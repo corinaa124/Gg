@@ -78,10 +78,20 @@
 	{
         "name": "Sabotage Penalty",
         "cost": -1,
-        "maintenance": 10,
-        "uniques": ["[-2 Happiness, -1 Production, +10 Food] per [1] population [in this city]", "Unsellable", "Never destroyed when the city is captured", "[-100]% weight to this choice for AI decisions", "Only available <in cities without a [Bakery]>",
+        "maintenance": 30,
+        "uniques": ["[-2 Happiness, -1 Production, +10 Food] per [1] population [in this city]", "Unsellable", "Never destroyed when the city is captured", "Only available <in cities without a [Bakery]>",
 		           "Unbuildable",
+			       "[+1] population [in this city] <every [3] turns> <before turn number [120]>",
                    "Triggers a global alert upon completion"
+		],
+	},
+	{
+        "name": "Remove Penalty",
+		"requiredBuilding": "Sabotage Penalty",
+		"uniqueTo": "Human player",
+        "cost": 10,
+        "maintenance": 1,
+        "uniques": ["Remove [Sabotage Penalty] [in this city]","Unbuildable"
 		],
 	}
 ]
