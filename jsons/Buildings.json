@@ -73,9 +73,7 @@
 		"maintenance": 2,
 		"hurryCostModifier": 25,
 		"requiredTech": "Pottery",
-		"uniques": ["Only available <when religion is enabled>", "Destroyed when the city is captured",
-		"All newly-trained [Missionary] units [in this city] receive the [Devo] promotion",
-        "All newly-trained [Great Prophet] units [in this city] receive the [Devo] promotion"]
+		"uniques": ["Only available <when religion is enabled>", "Destroyed when the city is captured"]
 	},
 	{
         "name": "Cannery",
