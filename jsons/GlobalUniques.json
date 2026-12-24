@@ -2,8 +2,8 @@
   "uniques": [
     "[+2] Movement <for [Civilian] units> <for [Human player] Civilizations>",
     "[+2] Movement <for [Great Person] units> <for [Human player] Civilizations>",
-    "[Civilian] units gain the [Swift Support] promotion <upon being recruited> <for [Human player] Civilizations>",
-    "[Great Person] units gain the [Swift Support] promotion <upon being recruited> <for [Human player] Civilizations>",
+    "[Civilian] units gain the [Swift Support] promotion <for [Human player] Civilizations>",
+    "[Great Person] units gain the [Swift Support] promotion <for [Human player] Civilizations>",
     "Gain a free [Sabotage Penalty] [in this city] <upon building a [Sabotage Site] improvement>"
   ]
 }
