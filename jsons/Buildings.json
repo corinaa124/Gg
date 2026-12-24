@@ -76,11 +76,12 @@
 		"uniques": ["Only available <when religion is enabled>", "Destroyed when the city is captured"]
 	},
 	{
-        "name": "Cannery",
-        "cost": 60,
-		"uniqueTo": "Human player",
+        "name": "Sabotage Penalty",
+        "cost": -1,
         "maintenance": 10,
-		"requiredTech": "Sailing",
-        "uniques": ["[-2 Happiness, -1 Production, +10 Food] per [1] population [in this city]", "Unsellable", "Never destroyed when the city is captured", "[-100]% weight to this choice for AI decisions", "Only available <in cities without a [Bakery]>"],
+        "uniques": ["[-2 Happiness, -1 Production, +10 Food] per [1] population [in this city]", "Unsellable", "Never destroyed when the city is captured", "[-100]% weight to this choice for AI decisions", "Only available <in cities without a [Bakery]>",
+		           "Unbuildable",
+                   "Triggers a global alert upon completion"
+		],
 	}
 ]
