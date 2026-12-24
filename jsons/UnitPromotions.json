@@ -4,6 +4,10 @@
 		"uniques": ["[+1] Movement", "[+1] Sight", "Ignores terrain cost", "[+100]% XP gained from combat", "Heals [50] damage if it kills a unit"],
 	},
 	{
+		"name": "Swift Support",
+		"uniques": ["[+1] Sight", "Ignores terrain cost", "Can move immediately once bought", "May enter foreign tiles without open borders"],
+	},
+	{
 		"name": "Organic",
 		"uniques": ["[+50]% Strength <when fighting in [Open terrain] tiles>",
 			"[+60]% Strength <when fighting in [Rough terrain] tiles>",
@@ -19,10 +23,6 @@
 			"Automation is a primary action",
 			"Can move after attacking"
 		],
-	},
-	{
-		"name": "Devo",
-		"uniques": ["[+2] Movement"],
-	},
+	}
 ]
 		
