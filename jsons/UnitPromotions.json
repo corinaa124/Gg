@@ -1,7 +1,7 @@
 [
 	{
 		"name": "Organic Remedies",
-		"uniques": ["[+1] Movement", "[+1] Sight", "Ignores terrain cost", "[+100]% XP gained from combat", "Heals [50] damage if it kills a unit"],
+		"uniques": ["[+1] Movement", "[+1] Sight", "Ignores terrain cost", "[+100]% XP gained from combat", "Heals [50] damage if it kills a unit", "Can move immediately once bought"],
 	},
 	{
 		"name": "Swift Support",
