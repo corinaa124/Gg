@@ -104,7 +104,7 @@
             "[+1 Food, +1 Production] from [Grassland] tiles [in this city]",
 			"Destroyed when the city is captured",
 			"[30]% Food is carried over after population increases [in this city]",
-            "[-40]% Unhappiness from [Population] [in this city]"],
+            "[-40]% Unhappiness from [Population] [in this city]"
 		],
 	}
 ]
