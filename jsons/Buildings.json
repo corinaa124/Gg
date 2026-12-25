@@ -93,5 +93,14 @@
         "maintenance": 1,
         "uniques": ["Remove [Sabotage Penalty] [in this city]","Unbuildable"
 		],
+	},
+	{
+        "name": "Super State",
+		"uniqueTo": "Human player",
+        "cost": 10,
+        "maintenance": 1,
+        "uniques": ["[+1 Food, +1 Production] per [1] population [in this city]",
+			"Unbuildable"
+		],
 	}
 ]
