@@ -105,6 +105,7 @@
         "maintenance": 1,
         "uniques": ["[+1 Food, +1 Production, +3 Culture] per [1] population [in this city]",
 			"Unbuildable",
+			"[+1] population [in this city]",
 			"[2] free [Worker] units appear",
             "[+1 Food, +1 Production] from [Grassland] tiles [in this city]",
 			"Destroyed when the city is captured",
