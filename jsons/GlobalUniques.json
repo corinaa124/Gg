@@ -6,6 +6,7 @@
     "[Great Person] units gain the [Swift Support] promotion <for [Human player] Civilizations>",
     "Gain a free [Sabotage Penalty] [in this city] <upon building a [Sabotage Site] improvement>",
     "[-33]% Strength <for [All] units> <when below [-20] [Happiness]>",
-    "[-50]% [Science] [in all cities] <when below [-15] [Happiness]>"
+    "[-50]% [Science] [in all cities] <when below [-15] [Happiness]>",
+    "Gain a free [Super State] [in this city] <upon building a [SS Site] improvement> <for [City-State] Civilizations>"
   ]
 }
