@@ -88,7 +88,7 @@ BuildingIcons/Gas Storage
   orig: 100, 100
   offset: 0, 0
   index: -1
-BuildingIcons/Gas Works
+BuildingIcons/SS Site
   rotate: false
   xy: 1602, 162
   size: 100, 100
