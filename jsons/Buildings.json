@@ -33,8 +33,8 @@
 		"[-40]% Gold cost of upgrading <for [Military] units>",
 		"[+1 Gold, +1 Happiness] per [2] population [in capital]",
 		"Gain [5] Influence per turn with City-States you could demand tribute from",
-		"[-25]% City-State Influence degradation",
-		"[1] free [Worker] units appear"]
+		"[-25]% City-State Influence degradation"
+		]
 	},
     {
         "name": "Arboretium",
@@ -52,6 +52,7 @@
 	    "All newly-trained [Military] units [in this city] receive the [Organic Remedies] promotion",
 		"All newly-trained [Archery] units [in this city] receive the [Organic] promotion",
 	    "[+2 Gold, +1 Production, +1 Faith] per [1] population [in this city]",
+		"[1] free [Worker] units appear",
 		"Destroyed when the city is captured", "Only available <for [Human player] Civilizations>"],
 		"requiredTech": "Agriculture"
     },
