@@ -2,8 +2,7 @@
 	{
 		"name": "Sabotage Site",
 		"terrainsCanBeBuiltOn": ["Plains","Grassland","Desert","Flood plains"],
-		"food": 1,
-		"turnsToBuild": 3,
+		"turnsToBuild": 2,
 		"uniqueTo": "Human player",
 		"techRequired": "Agriculture",
 		"uniques": ["Can be built outside your borders",
@@ -13,8 +12,7 @@
 	{
 		"name": "SS Site",
 		"terrainsCanBeBuiltOn": ["Plains","Grassland","Desert","Flood plains"],
-		"food": 1,
-		"turnsToBuild": 3,
+		"turnsToBuild": 2,
 		"uniqueTo": "Human player",
 		"techRequired": "Agriculture",
 		"uniques": ["Can be built outside your borders",
