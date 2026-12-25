@@ -83,7 +83,8 @@
         "uniques": ["[-2 Happiness, -1 Production, +10 Food] per [1] population [in this city]", "Unsellable", "Never destroyed when the city is captured", "Only available <in cities without a [Bakery]>",
 		           "Unbuildable",
 			       "[+1] population [in this city] <every [3] turns> <before turn number [120]>",
-                   "Triggers a global alert upon completion"
+                   "Triggers a global alert upon completion",
+			       "Suppress warning [is both granted free and could possibly be removed by triggers]"
 		],
 	},
 	{
