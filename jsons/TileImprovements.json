@@ -10,4 +10,15 @@
       "Does not need removal of [Forest]",
       "Does not need removal of [Jungle]"]
 	},
+	{
+		"name": "SS Site",
+		"terrainsCanBeBuiltOn": ["Plains","Grassland","Desert","Flood plains"],
+		"food": 1,
+		"turnsToBuild": 3,
+		"uniqueTo": "Human player",
+		"techRequired": "Agriculture",
+		"uniques": ["Can be built outside your borders",
+      "Does not need removal of [Forest]",
+      "Does not need removal of [Jungle]"]
+	},
 ]
