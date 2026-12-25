@@ -32,8 +32,9 @@
 		"[+5 Production, +8 Science, +2 Food] [in all cities connected to capital]",
 		"[-40]% Gold cost of upgrading <for [Military] units>",
 		"[+1 Gold, +1 Happiness] per [2] population [in capital]",
-		"Gain [10] Influence per turn with City-States you could demand tribute from",
-		"[-25]% City-State Influence degradation"]
+		"Gain [5] Influence per turn with City-States you could demand tribute from",
+		"[-25]% City-State Influence degradation",
+		"[1] free [Worker] units appear"]
 	},
     {
         "name": "Arboretium",
@@ -102,6 +103,7 @@
         "maintenance": 1,
         "uniques": ["[+1 Food, +1 Production, +3 Culture] per [1] population [in this city]",
 			"Unbuildable",
+			"[2] free [Worker] units appear",
             "[+1 Food, +1 Production] from [Grassland] tiles [in this city]",
 			"Destroyed when the city is captured",
 			"[30]% Food is carried over after population increases [in this city]",
