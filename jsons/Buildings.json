@@ -96,11 +96,15 @@
 	},
 	{
         "name": "Super State",
-		"uniqueTo": "Human player",
+		"isNationalWonder": true,
         "cost": 10,
         "maintenance": 1,
-        "uniques": ["[+1 Food, +1 Production] per [1] population [in this city]",
-			"Unbuildable"
+        "uniques": ["[+1 Food, +1 Production, +3 Culture] per [1] population [in this city]",
+			"Unbuildable",
+            "[+1 Food, +1 Production] from [Grassland] tiles [in this city]",
+			"Destroyed when the city is captured",
+			"[30]% Food is carried over after population increases [in this city]",
+            "[-40]% Unhappiness from [Population] [in this city]"],
 		],
 	}
 ]
