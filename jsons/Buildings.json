@@ -11,8 +11,7 @@
         "uniqueTo": "Human player",
         "uniques": ["[+2 Food, +1 Production, +2 Gold] from [Hill] tiles [in this city]",
 		"[+1 Food] from [Grassland] tiles [in this city]",
-        "[+1 Food] from [Plains] tiles [in this city]",
-		"[+5 Production, +6 Science] from [Great Improvement] tiles [in this city]",
+        "[+1 Food] from [Plains] tiles [in this city] <after discovering [Construction]>",
 		"[+1 Food] from [Farm] tiles [in this city] <after discovering [Construction]>",
 		"[+1 Food] from [Water] tiles [in this city] <after discovering [Construction]>",
 		"[20]% Food is carried over after population increases [in this city]",
@@ -32,7 +31,6 @@
 		"[+5 Production, +8 Science, +2 Food] [in all cities connected to capital]",
 		"[-40]% Gold cost of upgrading <for [Military] units>",
 		"[+1 Gold, +1 Happiness] per [2] population [in capital]",
-		"Gain [5] Influence per turn with City-States you could demand tribute from",
 		"[-25]% City-State Influence degradation"
 		]
 	},
@@ -52,7 +50,6 @@
 	    "All newly-trained [Military] units [in this city] receive the [Organic Remedies] promotion",
 		"All newly-trained [Archery] units [in this city] receive the [Organic] promotion",
 	    "[+2 Gold, +1 Production, +1 Faith] per [1] population [in this city]",
-		"[1] free [Worker] units appear",
 		"Destroyed when the city is captured", "Only available <for [Human player] Civilizations>"],
 		"requiredTech": "Agriculture"
     },
@@ -63,19 +60,8 @@
 		"production": 5,
         "happiness": 1,
         "maintenance": 1,
-        "uniques": ["Must be next to [Coast]"],
+        "uniques": ["Must be next to [Coast]", "[+1 Food] from [Water] tiles [in this city] <after discovering [Observatory]>"],
         "requiredTech": "Sailing"
-	},
-	{
-		"name": "Templex",
-		"replaces":"Shrine"
-		"uniqueTo": "Human player",
-		"faith": 2,
-		"production": 2,
-		"maintenance": 2,
-		"hurryCostModifier": 25,
-		"requiredTech": "Pottery",
-		"uniques": ["Only available <when religion is enabled>", "Destroyed when the city is captured"]
 	},
 	{
         "name": "Sabotage Penalty",
@@ -83,7 +69,7 @@
         "maintenance": 30,
         "uniques": ["[-2 Happiness, -1 Production, +10 Food] per [1] population [in this city]", "Unsellable", "Never destroyed when the city is captured", "Only available <in cities without a [Bakery]>",
 		           "Unbuildable",
-			       "[+1] population [in this city] <every [3] turns> <before turn number [120]>",
+			       "[+1] population [in this city] <every [2] turns> <before turn number [120]>",
                    "Triggers a global alert upon completion",
 			       "Suppress warning [is both granted free and could possibly be removed by triggers]"
 		],
