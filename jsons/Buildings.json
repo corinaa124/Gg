@@ -83,6 +83,26 @@
         "uniques": ["Remove [Sabotage Penalty] [in this city]","Unbuildable"
 		],
 	},
+  {
+    "name": "Gilded Shell",
+    "cost": 50,
+	"uniqueTo": "Human player",
+    "hurryCostModifier": 0,
+    "percentStatBonus": {
+      "science": -70,
+      "production": -70,
+      "culture": -70
+    },
+    "uniques": [
+      "Unbuildable",
+      "Unsellable",
+      "[+15] population [in this city]",
+		"[+1 Happiness] per [1] population [in this city] <before the [Industrial era]>"
+    ],
+    "civilopediaText": [
+      { "text": "Can only be bought with Gold. Grants +15 population and +15 Happiness, but cuts Science, Production, and Culture by 50% in this city." }
+    ]
+  },
 	{
         "name": "Super State",
         "cost": 10,
