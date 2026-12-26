@@ -14,6 +14,7 @@
         "[+1 Food] from [Plains] tiles [in this city] <after discovering [Construction]>",
 		"[+1 Food] from [Farm] tiles [in this city] <after discovering [Construction]>",
 		"[+1 Food] from [Water] tiles [in this city] <after discovering [Construction]>",
+		"[+1 Science] from [Lumber mill] tiles [in this city] <after discovering [Astronomy]>",
 		"[20]% Food is carried over after population increases [in this city]",
         "[-40]% Unhappiness from [Population] [in this city]"],
         "requiredTech": "Agriculture"
@@ -28,9 +29,9 @@
         "requiredTech": "Archery",
         "uniques": ["Earn [100]% of killed [Military] unit's [Cost] as [Science]",
 		"Allied City-States will occasionally gift Great People",
-		"[+5 Production, +8 Science, +2 Food] [in all cities connected to capital]",
+		"[+8 Production, +8 Science, +2 Food] [in all cities connected to capital]",
 		"[-40]% Gold cost of upgrading <for [Military] units>",
-		"[+1 Gold, +1 Happiness] per [2] population [in capital]",
+		"[+1 Gold, +1 Happiness, +1 Science] per [2] population [in capital]",
 		"[-25]% City-State Influence degradation"
 		]
 	},
@@ -47,7 +48,6 @@
         "uniqueTo": "Human player",
         "specialistSlots": {"Scientist": 2},
         "uniques": ["[-60]% Gold cost of acquiring tiles [in this city]",
-	    "All newly-trained [Military] units [in this city] receive the [Organic Remedies] promotion",
 		"All newly-trained [Archery] units [in this city] receive the [Organic] promotion",
 	    "[+2 Gold, +1 Production, +1 Faith] per [1] population [in this city]",
 		"Destroyed when the city is captured", "Only available <for [Human player] Civilizations>"],
