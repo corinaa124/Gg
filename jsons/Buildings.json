@@ -60,14 +60,14 @@
 		"production": 5,
         "happiness": 1,
         "maintenance": 1,
-        "uniques": ["Must be next to [Coast]", "[+1 Food] from [Water] tiles [in this city] <after discovering [Observatory]>"],
+        "uniques": ["Must be next to [Coast]", "[+1 Food] from [Water] tiles [in this city] <after discovering [Astronomy]>"],
         "requiredTech": "Sailing"
 	},
 	{
         "name": "Sabotage Penalty",
         "cost": -1,
         "maintenance": 30,
-        "uniques": ["[-2 Happiness, -1 Production] per [1] population [in this city] <starting from the [Medieval Era]>", "Unsellable", "Never destroyed when the city is captured", "Only available <in cities without a [Bakery]>",
+        "uniques": ["[-2 Happiness, -1 Production] per [1] population [in this city] <starting from the [Medieval era]>", "Unsellable", "Never destroyed when the city is captured", "Only available <in cities without a [Bakery]>",
 		           "Unbuildable",
 			       "[+4] population [in this city]",
                    "Triggers a global alert upon completion",
