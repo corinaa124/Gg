@@ -96,6 +96,7 @@
     "uniques": [
       "Unbuildable",
       "Unsellable",
+	  "Can be purchased with [Gold] [in all cities]",
       "[+15] population [in this city]",
 	  "[+1 Happiness] per [1] population [in this city] <when not at war>",
 	  "[-2 Happiness] per [1] population [in this city] <when at war>"
