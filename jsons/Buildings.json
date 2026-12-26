@@ -86,7 +86,6 @@
   {
     "name": "Gilded Shell",
     "cost": 50,
-	"uniqueTo": "Human player",
     "hurryCostModifier": 0,
     "percentStatBonus": {
       "science": -60,
@@ -98,7 +97,7 @@
       "Unsellable",
 	  "Can be purchased with [Gold] [in all cities]",
       "[+35] population [in this city]",
-	  "[+1 Happiness] per [1] population [in this city] <when not at war>",
+	  "[+1 Happiness, +1 Food] per [1] population [in this city] <when not at war>",
 	  "[-2 Happiness] per [1] population [in this city] <when at war>"
     ],
     "civilopediaText": [
