@@ -32,7 +32,8 @@
 		"Allied City-States will occasionally gift Great People",
 		"[+8 Production, +8 Science, +2 Food] [in all cities connected to capital]",
 		"[-40]% Gold cost of upgrading <for [Military] units>",
-		"[+1 Gold, +1 Happiness, +1 Science] per [2] population [in capital]"
+		"[+1 Gold, +1 Happiness, +1 Science] per [2] population [in capital]",
+		"Can spend Gold to annex or puppet a City-State that has been your Ally for [5] turns"
 		]
 	},
     {
