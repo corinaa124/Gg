@@ -15,6 +15,7 @@
 		"[+1 Food] from [Farm] tiles [in this city] <after discovering [Construction]>",
 		"[+1 Food] from [Water] tiles [in this city] <after discovering [Construction]>",
 		"[+1 Science] from [Lumber mill] tiles [in this city] <after discovering [Astronomy]>",
+		"[+1 Production] from [River] tiles [in this city] <after discovering [Astronomy]>",
 		"[20]% Food is carried over after population increases [in this city]",
         "[-40]% Unhappiness from [Population] [in this city]"],
         "requiredTech": "Agriculture"
