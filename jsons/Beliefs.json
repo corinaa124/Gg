@@ -2,8 +2,8 @@
   {
         "name": "Peace Loving Me",
         "type": "Founder",
-        "uniques": ["[+5 Gold, +5 Culture, +1 Faith] from every [5] global followers [in all cities]",
-                   "[+4 Science, +1 Food] from every [Wonder]",
+        "uniques": ["[+1 Gold, +1 Culture, +1 Faith] from every [1] global followers [in all cities]",
+                   "[+4 Science, +1 Food, +1 Production] from every [Wonder]",
                    "[+6 Science] for each global city following this religion",
                    "[+34]% Natural religion spread [in all cities]", "[+34]% Natural religion spread [in all cities] <after discovering [Printing Press]>"
         ]
